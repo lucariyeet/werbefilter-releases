@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "tag_name": "v200090002",
+  "name": "Version 0002.0009.0002",
+  "asset": "werbefilter.apk",
+  "size": 4694187,
+  "sha256": "219c85dcbc50a12a2024bca656bf218faf3996698ab11912f15819f9dd43e97a",
+  "notes": "- netzschutz: Ausgenommene Apps und Bezahl-Apps werden jetzt in jedem Modus nie gefiltert oder protokolliert, auch wenn nur die Firewall l\u00e4uft oder sie \u00fcber Tor gehen; nur eine ausdr\u00fcckliche Sperre der Firewall geht vor\n"
+}
